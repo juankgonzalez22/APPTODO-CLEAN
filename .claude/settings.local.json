@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm start)",
+      "Bash(timeout:*)",
+      "Bash(npx tsc:*)",
+      "Bash(dir:*)",
+      "Bash(head:*)",
+      "Bash(xcopy:*)",
+      "Bash(robocopy:*)",
+      "Bash(rd /s /q appdomain)",
+      "Bash(rd /s /q appdata)",
+      "Bash(rd /s /q appdi)",
+      "Bash(rd /s /q apppresentation)",
+      "Bash(npx expo start:*)",
+      "Bash(ping:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
